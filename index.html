@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>刘丰源 · 个人简历 | 售前顾问 / 解决方案工程师 / 虚拟化运维</title>
+<meta name="description" content="刘丰源，11 年企业 IT 基础设施经验，VMware SDDC 全栈（VCP-DCV/NV/DM/CMP + VCAP-NV + CKA + HCNP + ITIL4），专注数据中心虚拟化、容灾双活、云原生与虚拟桌面。" />
+<link rel="canonical" href="https://resume.omom.cc/" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="刘丰源 · 个人简历" />
+<meta property="og:description" content="售前顾问 / 解决方案工程师 / 虚拟化运维 — 11 年企业 IT 基础设施经验" />
+<meta property="og:url" content="https://resume.omom.cc/" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="刘丰源 · 个人简历" />
+<meta name="twitter:description" content="售前顾问 / 解决方案工程师 / 虚拟化运维 — 11 年企业 IT 基础设施经验" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "刘丰源",
+  "alternateName": "FengyuanLiu",
+  "url": "https://resume.omom.cc/",
+  "jobTitle": "解决方案工程师",
+  "email": "liu13011267562@163.com",
+  "telephone": "13011267562",
+  "knowsAbout": ["虚拟化", "VMware", "NSX-T", "容灾", "双活", "云原生", "Kubernetes", "虚拟桌面", "存储", "网络"]
+}
+</script>
+<style>
+  :root {
+    --bg: #0a0a14;
+    --bg-2: #0d0d1a;
+    --panel: rgba(20, 20, 38, 0.72);
+    --accent-1: #bd93f9;
+    --accent-2: #ff79c6;
+    --accent-3: #8be9fd;
+    --text: #e6e6f0;
+    --text-muted: #9a9ab0;
+    --text-dim: #6b6b85;
+    --border: rgba(189, 147, 249, 0.18);
+    --font-mono: "SF Mono", "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, monospace;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--bg);
+    background-image:
+      radial-gradient(1200px 500px at 20% -10%, rgba(189, 147, 249, 0.12), transparent 60%),
+      radial-gradient(1000px 500px at 90% 0%, rgba(255, 121, 198, 0.08), transparent 55%);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-3); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 24px 96px; }
+
+  /* ---- Hero ---- */
+  .hero { padding: 56px 0 40px; }
+  .hero-inner { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; justify-content: space-between; }
+  .eyebrow {
+    font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.18em;
+    color: var(--accent-1); text-transform: uppercase; margin-bottom: 14px;
+  }
+  h1 { font-size: 46px; font-weight: 700; letter-spacing: 0.02em; line-height: 1.15; }
+  h1 .dot { color: var(--accent-2); }
+  .subtitle { font-size: 18px; color: var(--accent-3); margin-top: 10px; font-weight: 600; }
+  .tagline { font-size: 14px; color: var(--text-muted); margin-top: 10px; }
+  .contact-chips { display: flex; flex-wrap: wrap; gap: 10px; padding-bottom: 6px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-family: var(--font-mono); font-size: 13.5px; color: var(--text);
+    background: var(--panel); border: 1px solid var(--border);
+    padding: 8px 14px; border-radius: 999px; white-space: nowrap;
+  }
+  .chip .ic { opacity: 0.85; }
+
+  /* ---- Section 通用 ---- */
+  section { margin-top: 40px; }
+  .sec-head { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+  .sec-head .num { font-family: var(--font-mono); color: var(--accent-1); font-size: 14px; }
+  .sec-head h2 { font-size: 24px; font-weight: 700; }
+  .sec-head::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+
+  .panel {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px 24px;
+  }
+
+  /* ---- 证书 ---- */
+  .certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+  .cert {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    padding: 13px 15px; display: flex; flex-direction: column; gap: 2px;
+  }
+  .cert .name { font-weight: 700; font-size: 15px; color: var(--text); }
+  .cert .full { font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+  .cert.vcap .name { color: var(--accent-1); }
+
+  /* ---- 时间线（经验/项目） ---- */
+  .timeline { position: relative; padding-left: 22px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px;
+    width: 2px; background: linear-gradient(var(--accent-1), var(--accent-2));
+    opacity: 0.4;
+  }
+  .job, .project { position: relative; padding-bottom: 30px; }
+  .job:last-child, .project:last-child { padding-bottom: 0; }
+  .job::before, .project::before {
+    content: ""; position: absolute; left: -22px; top: 8px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--bg); border: 3px solid var(--accent-1);
+  }
+  .jobHead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
+  .jobHead h3 { font-size: 17px; font-weight: 700; }
+  .jobHead .co { font-size: 14px; color: var(--accent-3); font-weight: 600; }
+  .jobHead .period { font-family: var(--font-mono); font-size: 12.5px; color: var(--text-dim); margin-left: auto; }
+  ul { list-style: none; margin-top: 10px; }
+  li { position: relative; padding-left: 18px; margin-top: 6px; font-size: 14.5px; color: var(--text-muted); }
+  li::before { content: "▸"; position: absolute; left: 0; color: var(--accent-2); font-size: 12px; top: 1px; }
+  li strong { color: var(--text); font-weight: 600; }
+
+  .projectHead h3 { font-size: 16px; font-weight: 700; color: var(--text); }
+  .projectHead .tag { font-size: 11.5px; color: var(--accent-1); font-family: var(--font-mono); }
+  .project .block { margin-top: 10px; }
+  .project .block .lbl { font-size: 12px; font-family: var(--font-mono); color: var(--accent-3); letter-spacing: 0.05em; }
+  .project .block p { font-size: 14px; color: var(--text-muted); margin-top: 3px; }
+
+  /* ---- 求职意向 / 教育 ---- */
+  .intro-line { font-size: 15.5px; color: var(--text-muted); }
+  .intro-line b { color: var(--text); }
+  .edu-line { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; }
+  .edu-line .school { font-size: 16px; font-weight: 700; }
+  .edu-line .major { color: var(--accent-3); font-size: 14.5px; }
+
+  /* ---- Footer ---- */
+  footer {
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center;
+    color: var(--text-dim); font-size: 13px;
+  }
+  footer .links { display: flex; gap: 18px; }
+  footer .links a { color: var(--text-muted); }
+  footer .links a:hover { color: var(--accent-3); }
+
+  /* ---- 打印/下载按钮 ---- */
+  .fab {
+    position: fixed; right: 24px; bottom: 24px; z-index: 10;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    color: #0a0a14; font-weight: 700; font-size: 14px;
+    padding: 12px 20px; border-radius: 999px; cursor: pointer; border: none;
+    box-shadow: 0 8px 30px rgba(189, 147, 249, 0.35);
+    transition: transform 0.15s ease;
+  }
+  .fab:hover { transform: translateY(-2px); text-decoration: none; }
+
+  @media (max-width: 640px) {
+    h1 { font-size: 34px; }
+    .jobHead .period { margin-left: 0; width: 100%; }
+    .certs { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* ---- 打印（导出 PDF）---- */
+  @media print {
+    body { background: #fff !important; color: #111 !important; }
+    .fab, .no-print { display: none !important; }
+    .wrap { max-width: none; padding: 0; }
+    .hero { padding: 8px 0 20px; }
+    .panel, .cert, .chip { background: #fff !important; border: 1px solid #ddd !important; }
+    h1, h2, h3 { color: #111 !important; }
+    .sec-head::after, .timeline::before, .job::before, .project::before { display: none; }
+    li, .block p, .intro-line, .tagline { color: #333 !important; }
+    li::before { color: #555 !important; }
+    .subtitle, .co, .major, .block .lbl, .eyebrow, .sec-head .num, .projectHead .tag { color: #444 !important; }
+    .job, .project, .cert, .panel { break-inside: avoid; }
+    a { color: #111 !important; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow">Curriculum Vitae</p>
+        <h1>刘丰源<span class="dot">.</span></h1>
+        <p class="subtitle">售前顾问 · 解决方案工程师 · 虚拟化运维</p>
+        <p class="tagline">11 年企业 IT 基础设施经验 &nbsp;|&nbsp; VMware SDDC 全栈 · 容灾双活 · 云原生</p>
+      </div>
+      <div class="contact-chips">
+        <a class="chip" href="tel:13011267562"><span class="ic">📱</span>13011267562</a>
+        <a class="chip" href="mailto:liu13011267562@163.com"><span class="ic">✉️</span>liu13011267562@163.com</a>
+        <span class="chip"><span class="ic">📍</span>河南</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="sec-head"><span class="num">01</span><h2>求职意向</h2></div>
+      <div class="panel intro-line">
+        意向岗位：<b>售前顾问</b> · <b>技术经理</b> · <b>解决方案工程师</b> · <b>虚拟化运维工程师</b>，聚焦数据中心虚拟化、容灾双活与云原生方向。
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><span class="num">02</span><h2>教育背景</h2></div>
+      <div class="panel">
+        <div class="edu-line"><span class="school">北京邮电大学</span><span class="major">计算机科学与技术</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><span class="num">03</span><h2>技能证书</h2></div>
+      <div class="certs">
+        <div class="cert vcap"><span class="name">VCAP-NV</span><span class="full">VMware Certified Advanced Professional — Network Virtualization Design</span></div>
+        <div class="cert"><span class="name">VCP-DCV</span><span class="full">Data Center Virtualization</span></div>
+        <div class="cert"><span class="name">VCP-NV</span><span class="full">Network Virtualization</span></div>
+        <div class="cert"><span class="name">VCP-DM</span><span class="full">Desktop and Mobility</span></div>
+        <div class="cert"><span class="name">VCP-CMP</span><span class="full">Cloud Management and Automation</span></div>
+        <div class="cert"><span class="name">CKA</span><span class="full">Certified Kubernetes Administrator</span></div>
+        <div class="cert"><span class="name">HCNP</span><span class="full">Huawei Certified Network Professional</span></div>
+        <div class="cert"><span class="name">ITIL4</span><span class="full">IT Service Management Foundation</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><span class="num">04</span><h2>工作经验</h2></div>
+      <div class="timeline">
+
+        <div class="job">
+          <div class="jobHead">
+            <h3>解决方案工程师</h3>
+            <span class="co">北京信诺时代科技股份有限公司</span>
+            <span class="period">2017 — 至今</span>
+          </div>
+          <ul>
+            <li>根据用户现有数据中心架构，基于<strong>网络、安全、存储、备份、灾备</strong>提出合理化建议；</li>
+            <li>支持项目售前售后，协助销售调研、发掘用户潜在需求，制定有效的应对方案；</li>
+            <li>围绕信息化、数字化建设、运维管理、信息安全，以咨询方式提供思路，帮助用户对 IT 信息化建设<strong>分级分年规划</strong>；</li>
+            <li>按需检查客户数据中心整体 VMware 产品架构、流程和组织计划，提出符合用户的调整策略；</li>
+            <li>支持用户对数据中心的规划、扩容、升级、持续优化，提供策略意见和最佳实践；</li>
+            <li>支持项目实施，实施过程中的问题处理、沟通协调，担任<strong>项目经理</strong>角色；</li>
+            <li>项目技术支持、方案编写、技术交流、虚拟化等产品知识赋能，市场推广与技术发展研讨直播支持；</li>
+            <li>项目招投标文件管理及编写（投标书、技术方案、实施方案等）；</li>
+            <li>项目方案设计、架构问题交流、复杂方案实施、技术原理培训；</li>
+            <li>产品兼容合作厂商测试，全栈虚拟化演示平台搭建与维护。</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="jobHead">
+            <h3>服务器工程师 / 虚拟化工程师</h3>
+            <span class="co">北京双鑫汇科技股份有限公司</span>
+            <span class="period">2015 — 2017</span>
+          </div>
+          <ul>
+            <li>VMware 产品的<strong>实施、售后、POC</strong>；</li>
+            <li>技术方案交流讲解，组织实施过程中调研、实施、资料归档；</li>
+            <li>配合销售沟通客户需求，制定方案与计划；</li>
+            <li>服务器、存储、网络的故障处理；</li>
+            <li>数据中心巡检、生成报告及对应的改进建议措施落地。</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="jobHead">
+            <h3>运维工程师</h3>
+            <span class="co">车易拍（北京）汽车技术服务有限公司</span>
+            <span class="period">2013 — 2015</span>
+          </div>
+          <ul>
+            <li>负责公司内部 IT 网络的<strong>架构、规划、建设</strong>；</li>
+            <li>对各地数据中心网络和 IT 设备监控，保障基础设施可用性，同时检测内外网攻击；</li>
+            <li>数据中心硬件选型、采购合理建议，规划公司信息及网络设备购置成本；</li>
+            <li>日常服务器、操作系统维护；</li>
+            <li>IT 架构设计实施、防火墙、行为管理、核心交换、AD 域控等设备应用；</li>
+            <li>系统基础环境设计与建设（域服务器、DNS、DHCP、邮件服务器等）；</li>
+            <li>数据中心软、硬件设备生命周期管理、登记、出入库；</li>
+            <li>沟通协调多方软硬件厂商及第三方代理商的管理与技术支持；</li>
+            <li>办公系统维护（视频会议、邮箱、OA、现场拍卖系统）。</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><span class="num">05</span><h2>专业技能</h2></div>
+      <div class="panel">
+        <ul>
+          <li>设计并部署数据中心网络基础架构，迅速识别和解决网络故障；</li>
+          <li>帮助用户明晰数据中心<strong>备份、容灾、双活、高可用</strong>需求及落地建议；</li>
+          <li>能够挖掘客户现有环境中的问题，并给出针对性的解决方案；</li>
+          <li>能够针对<strong>软件定义数据中心（SDDC）</strong>架构给出详细解决方案；</li>
+          <li>VMware SDDC 架构设计、实施及技术文档编写；</li>
+          <li>VMware 虚拟化平台项目的设计规划及后期运维；</li>
+          <li>VMware、Citrix、深信服、华为、H3C 等虚拟化平台的安装部署、迁移、备份、故障处理、性能优化；</li>
+          <li>熟悉 X86/ARM 服务器安装配置，及 Windows/Linux 的服务配置与故障排查；</li>
+          <li>主流存储系统、磁盘阵列、SAN 网络交换机的配置与管理；</li>
+          <li>主流厂商服务器、存储、备份、虚拟化等系统平台的调试、排错、优化。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><span class="num">06</span><h2>项目经验</h2></div>
+      <div class="timeline">
+
+        <div class="project">
+          <div class="projectHead"><h3>兆易创新科技集团股份有限公司 · EUC 项目</h3><span class="tag">VMware Horizon / 虚拟桌面</span></div>
+          <div class="block"><span class="lbl">目标</span><p>替换公司终端用户计算基础设施，提供更高的灵活性、可访问性和安全性。</p></div>
+          <div class="block"><span class="lbl">职责</span><p>制定项目计划确保按时交付；设计并实施虚拟桌面环境，支持远程办公和 BYOD 策略。</p></div>
+          <div class="block"><span class="lbl">成果</span><p>提高员工工作灵活性与生产力；减少 IT 支持负担、改善用户体验；实施多因素认证提高安全性；实现应用自动化交付，降低部署更新成本；成功备份恢复用户数据。</p></div>
+        </div>
+
+        <div class="project">
+          <div class="projectHead"><h3>中国石油大学（华东）· 容灾数据中心项目</h3><span class="tag">容灾 / 高可用</span></div>
+          <div class="block"><span class="lbl">目标</span><p>确保学校业务连续性，提供高可用性的数据中心解决方案。</p></div>
+          <div class="block"><span class="lbl">职责</span><p>规划、设计、实施容灾解决方案；容灾需求分析，确定关键应用与数据的优先级；部署容灾数据中心（硬件、存储、网络）；定期容灾演练与可恢复性评估；提供培训与文档，并整体汇报学校信息化领导处。</p></div>
+          <div class="block"><span class="lbl">成果</span><p>定期容灾演练，评估容灾方案的性能与可行性，保障数据中心故障情况下的业务连续性。</p></div>
+        </div>
+
+        <div class="project">
+          <div class="projectHead"><h3>北京纳通集团 · 数据中心双活项目</h3><span class="tag">双活 / VMware SRM</span></div>
+          <div class="block"><span class="lbl">目标</span><p>创建双活数据中心架构，使一处数据中心故障时业务能无缝切换到另一处。</p></div>
+          <div class="block"><span class="lbl">职责</span><p>分析业务需求，确定关键应用与数据；设计部署容灾产品解决方案；创建虚拟网络、子网和安全策略，保证双中心数据同步与网络通信；实施 L2 扩展与 L3 跨中心连接，支持虚拟机流动性（无需重新分配 IP）。</p></div>
+          <div class="block"><span class="lbl">成果</span><p>成功实施 VMware 双活数据中心，故障切换时间（RTO）降至秒级；显著提高业务可用性与连续性。</p></div>
+        </div>
+
+        <div class="project">
+          <div class="projectHead"><h3>北京大学人民医院 · 数据中心升级项目</h3><span class="tag">vSphere / NSX-T / 防病毒</span></div>
+          <div class="block"><span class="lbl">目标</span><p>对现有虚拟化平台升级，涉及全院 1300+ 虚拟机、300+ 套业务系统（卫宁、PACS、HIS、血液、电子病历等）。</p></div>
+          <div class="block"><span class="lbl">职责</span><p>沟通确认项目实施关键阶段与关键风险点，逐项制定风险应对与紧急恢复方案；升级全部服务器；将分布式防火墙策略从 <strong>NSX-V 迁移到 NSX-T</strong> 架构；360 无代理防病毒全程保护。</p></div>
+          <div class="block"><span class="lbl">成果</span><p>虚拟化平台从 6.5 升级到 7.0，防火墙从 <strong>NSX-V 迁移到 NSX-T</strong>；保障业务持续运行、防病毒持续防护，全部处于合规兼容范围。</p></div>
+        </div>
+
+        <div class="project">
+          <div class="projectHead"><h3>首都医科大学附属北京友谊医院 · 虚拟化网络双活项目</h3><span class="tag">NSX-T / VXLAN</span></div>
+          <div class="block"><span class="lbl">目标</span><p>顺义新院区以 NSX-T 为基础，与老院区实现网络双活数据中心架构，分担老院区部分业务负载。</p></div>
+          <div class="block"><span class="lbl">职责</span><p>与用户和华为沟通 NSX-T Overlay 网络与华为 VXLAN 方案的可行性；完成 NSX-T 与华为的 POC 验证；负责整体实施、成本与进度把控、项目风险分析、实施过程文档整理及对院方汇报。</p></div>
+          <div class="block"><span class="lbl">成果</span><p>成功实施以 NSX-T 为基础的网络双活，与华为 VXLAN 对接，故障时快速恢复网络访问，并有效分担老院区负载。</p></div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 刘丰源 · 在线简历</span>
+    <div class="links">
+      <a href="https://blog.omom.cc/" target="_blank" rel="noopener">技术博客 ↗</a>
+      <a href="https://omom.cc/" target="_blank" rel="noopener">个人主页 ↗</a>
+      <a href="https://video.omom.cc/" target="_blank" rel="noopener">视频集 ↗</a>
+    </div>
+  </footer>
+
+</div>
+
+<button class="fab no-print" type="button" onclick="window.print()" aria-label="下载 PDF 简历">
+  <span aria-hidden="true">⭳</span> 下载 PDF
+</button>
+</body>
+</html>
