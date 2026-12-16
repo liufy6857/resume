@@ -92,7 +92,7 @@ const lockHtml = `<!DOCTYPE html>
 </html>
 `;
 
-fs.writeFileSync(plainPath, lockHtml);
+fs.writeFileSync(path.join(repoDir, 'index.html'), lockHtml);
 console.log('✅ 锁页 index.html 已生成');
 console.log('  salt  = ' + saltB64);
 console.log('  iv    = ' + ivB64);
